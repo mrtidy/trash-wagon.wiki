@@ -6,3 +6,5 @@ In short, we want to cut off any connectors that were on the motor controller an
 ![Victor SPX Preparation](https://github.com/mrtidy/trash-wagon/blob/master/wiki-content/VictorSPX-preparation.jpg)
 
 Note that this motor controller still has a 1x3P Dupont connector.  I had run out of Anderson Powerpole connectors and had to terminate the CAN bus so I left the Dupont connector on.  I created a Dupont CAN terminator by crimping a 120Ω resistor on a connector and then heat shrinking it.  The terminator is on this motor controller so that I can do some CAN testing with the Raspberry PI.
+
+![Dupont CAN Terminator](https://github.com/mrtidy/trash-wagon/blob/master/wiki-content/Dupont-terminator.jpg)
