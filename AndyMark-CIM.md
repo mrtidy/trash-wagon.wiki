@@ -1,0 +1,1 @@
+The original plan was to use the CIM as the main motor for the unload mechanism and for the tracks / wheels.  We most likely won't have enough room to use the CIM in the <Vehicle Track>
