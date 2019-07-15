@@ -5,3 +5,6 @@ Before we even turn the RPi on we have to do some preparation.  The [CAN HAT](ht
 
 ![RPi Preparation](https://github.com/mrtidy/trash-wagon/blob/master/wiki-content/RaspberryPi-preparation.jpg)
 
+Unfortunately, to really test out the ability for our code on the Raspberry Pi to talk to the motor controller over CAN we had to set up quite a lot.  Here is the most basic setup we could create.
+
+![RPi basic setup](https://github.com/mrtidy/trash-wagon/blob/master/wiki-content/RPi-basic-setup.jpg)
