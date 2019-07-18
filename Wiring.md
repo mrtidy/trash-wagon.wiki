@@ -1,0 +1,1 @@
+![annotated wiring picture](https://github.com/mrtidy/trash-wagon/blob/master/wiki-content/Annotated-Wiring.jpg)
