@@ -20,5 +20,6 @@ Range sensing data is intended to keep the robot from colliding with objects, dr
 # Power
 The Power system should report battery levels, voltage, and instantaneous current.
 
-# Actuators
-This system needs a better name.  The robot has a conveyor to dump the trash and a door that opens.  These need to be turned on, off, reversed, opened, and closed as needed.  The Control system will send the instructions but this system needs to take the instructions and communicate with the appropriate motor controllers, limit switches, etc.
+# Chassis
+The robot has a conveyor to dump the trash and a door that opens.  These need to be turned on, off, reversed, opened, and closed as needed.  The Control system will send the instructions but this system needs to take the instructions and communicate with the appropriate motor controllers, limit switches, etc.
+
