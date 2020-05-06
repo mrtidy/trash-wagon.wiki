@@ -23,3 +23,4 @@ The Power system should report battery levels, voltage, and instantaneous curren
 # Chassis
 The robot has a conveyor to dump the trash and a door that opens.  These need to be turned on, off, reversed, opened, and closed as needed.  The Control system will send the instructions but this system needs to take the instructions and communicate with the appropriate motor controllers, limit switches, etc.
 
+![chassis components diagram](https://github.com/mrtidy/trash-wagon/blob/master/wiki-content/Software-chassis.png)
