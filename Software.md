@@ -10,6 +10,8 @@ Some subsystem of monitor or control should capture all data and compare to past
 # Control
 This Control system runs the main run loop of the robot.  Data such as Range Sensing, Power, and Navigation is used by Control to make decisions to give to the Drivetrain.  Telemetry from Navigation can be compared with instructions previously given to the Drivetrain to determine if the robot is behaving correctly.  Data from Range Sensing can tell the robot that it is getting into a dangerous condition.
 
+![control components diagram](https://github.com/mrtidy/trash-wagon/blob/master/wiki-content/Software-control.png)
+
 # Navigation
 The GPS subsystem publishes telemetry data based on its hardware.  The Path Finding subsystem uses the telemetry data to recommend maneuvers.  
 
